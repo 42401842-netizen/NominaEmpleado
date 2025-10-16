@@ -51,4 +51,11 @@ public class Empleado {
             this.salarioMensual = salarioMensual;
         }
     }
-}
+    
+    //Método para mostrar la información del cliente
+    public void mostrarInfo() {
+        System.out.println("Empleado: " + nombre + " " + apellido);
+        System.out.println("Salario mensual: $" + salarioMensual);
+    }
+    
+}//cierra clase
