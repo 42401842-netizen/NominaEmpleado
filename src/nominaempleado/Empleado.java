@@ -14,4 +14,41 @@ public class Empleado {
     private String apellido;
     private double salarioMensual;
     
+    /** Constructor con tres campos*/
+    public Empleado(String nombre, String apellido, double salarioMensual) {
+        setNombre(nombre);
+        setApellido(apellido);
+        setSalarioMensual(salarioMensual);
+    }
+
+    // Métodos getters y setters
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getApellido() {
+        return apellido;
+    }
+
+    public void setApellido(String apellido) {
+        this.apellido = apellido;
+    }
+
+    public double getSalarioMensual() {
+        return salarioMensual;
+    }
+
+    // Método setter de validación para el salario si es negativo = 8500
+    public void setSalarioMensual(double salarioMensual) {
+        if (salarioMensual < 0) {
+            this.salarioMensual = 8500.00;
+        } else {
+            this.salarioMensual = salarioMensual;
+        }
+    }
 }
